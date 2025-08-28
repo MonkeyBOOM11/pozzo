@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>pozzo propiedades — Encuentra tu próximo hogar</title>
+    <meta name="description" content="Descubre propiedades, barrios y agentes de confianza en San Carlos de Bariloche. Agenda visitas y cierra con seguridad." />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://unpkg.com/@fontsource-variable/inter@5.0.18/index.css" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/custom.css" />
+  </head>
+  <body class="bg-white text-slate-900 antialiased scroll-smooth [font-family:'InterVariable',system-ui,-apple-system,Segoe_UI,Roboto,'Helvetica_Neue',Arial,'Noto_Sans',sans-serif]" style="background-image: radial-gradient(1200px 600px at 80% -10%, rgb(99 102 241 / 0.12), transparent), radial-gradient(900px 500px at 10% 0%, rgb(14 165 233 / 0.10), transparent);">
+    <!-- Top bar -->
+    <header class="sticky top-0 z-50 bg-white/70 backdrop-blur border-b border-slate-200 transition-colors">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="flex items-center justify-between py-4">
+          <!-- Logo -->
+          <a href="#" class="inline-flex items-center gap-2 group" aria-label="Inicio">
+            <span class="relative inline-flex h-8 w-8 items-center justify-center rounded-md bg-slate-900 text-white shadow-sm ring-1 ring-black/5 transition-transform duration-300 group-hover:-translate-y-0.5">
+              <span class="text-[13px] font-semibold tracking-tight">PP</span>
+            </span>
+            <span class="text-lg font-semibold tracking-tight text-slate-900">pozzo propiedades</span>
+          </a>
+
+          <!-- Desktop Nav -->
+          <nav class="hidden lg:flex items-center gap-8">
+            <a href="#listings" class="text-sm font-medium text-slate-700 hover:text-slate-900 transition-colors duration-300">Propiedades</a>
+            <a href="#neighborhoods" class="text-sm font-medium text-slate-700 hover:text-slate-900 transition-colors duration-300">Barrios</a>
+            <a href="#agents" class="text-sm font-medium text-slate-700 hover:text-slate-900 transition-colors duration-300">Agentes</a>
+            <a href="#how-it-works" class="text-sm font-medium text-slate-700 hover:text-slate-900 transition-colors duration-300">Cómo funciona</a>
+          </nav>
+
+          <!-- Actions -->
+          <div class="hidden lg:flex items-center gap-3">
+            <a href="#" class="inline-flex items-center gap-2 rounded-md border border-slate-300 px-3.5 py-2 text-sm font-medium text-slate-800 shadow-sm transition-all duration-300 hover:bg-slate-50 hover:border-indigo-300 hover:-translate-y-0.5">
+              <i data-lucide="plus" class="h-4 w-4"></i>
+              Publicar propiedad
+            </a>
+            <a href="#" class="inline-flex items-center gap-2 rounded-md bg-indigo-600 text-white px-3.5 py-2 text-sm font-medium shadow-sm transition-colors duration-300 hover:bg-indigo-500">
+              <i data-lucide="phone" class="h-4 w-4"></i>
+              Hablar con un agente
+            </a>
+          </div>
+
+          <!-- Mobile menu button -->
+          <button id="mobileMenuBtn" class="lg:hidden inline-flex items-center justify-center rounded-md border border-slate-300 p-2 transition-all duration-300 hover:bg-slate-50 hover:border-indigo-300" aria-label="Abrir menú">
+            <i data-lucide="menu" class="h-5 w-5"></i>
+          </button>
+        </div>
+
+        <!-- Mobile Nav -->
+        <div id="mobileMenu" class="lg:hidden hidden pb-4">
+          <nav class="grid gap-1 rounded-md border border-slate-200 p-2">
+            <a href="#listings" class="flex items-center justify-between rounded-md px-3 py-2 text-sm font-medium text-slate-800 transition-all duration-300 hover:bg-slate-50 hover:-translate-y-0.5">
+              Propiedades <i data-lucide="arrow-right" class="h-4 w-4"></i>
+            </a>
+            <a href="#neighborhoods" class="flex items-center justify-between rounded-md px-3 py-2 text-sm font-medium text-slate-800 transition-all duration-300 hover:bg-slate-50 hover:-translate-y-0.5">
+              Barrios <i data-lucide="arrow-right" class="h-4 w-4"></i>
+            </a>
+            <a href="#agents" class="flex items-center justify-between rounded-md px-3 py-2 text-sm font-medium text-slate-800 transition-all duration-300 hover:bg-slate-50 hover:-translate-y-0.5">
+              Agentes <i data-lucide="arrow-right" class="h-4 w-4"></i>
+            </a>
+            <a href="#how-it-works" class="flex items-center justify-between rounded-md px-3 py-2 text-sm font-medium text-slate-800 transition-all duration-300 hover:bg-slate-50 hover:-translate-y-0.5">
+              Cómo funciona <i data-lucide="arrow-right" class="h-4 w-4"></i>
+            </a>
+            <div class="h-px bg-slate-200 my-1"></div>
+            <a href="#" class="inline-flex items-center gap-2 rounded-md border border-slate-300 px-3 py-2 text-sm font-medium text-slate-800 transition-all duration-300 hover:bg-slate-50 hover:border-indigo-300">
+              <i data-lucide="plus" class="h-4 w-4"></i> Publicar propiedad
+            </a>
+            <a href="#" class="inline-flex items-center gap-2 rounded-md bg-indigo-600 text-white px-3 py-2 text-sm font-medium transition-colors duration-300 hover:bg-indigo-500">
+              <i data-lucide="phone" class="h-4 w-4"></i> Hablar con un agente
+            </a>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="relative">
+      <div class="absolute inset-0 -z-10">
+        <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=2070&auto=format&fit=crop" alt="" class="h-full w-full object-cover" />
+        <div class="absolute inset-0 bg-gradient-to-b from-white/70 via-white/60 to-indigo-50/80"></div>
+      </div>
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="grid lg:grid-cols-2 gap-10 items-center py-16 md:py-20">
+          <div class="space-y-6">
+            <div class="inline-flex items-center gap-2 rounded-full border border-slate-300 bg-white px-3 py-1.5 text-xs font-medium text-slate-700 shadow-sm">
+              <i data-lucide="sparkles" class="h-3.5 w-3.5"></i>
+              Nuevas propiedades todos los días
+            </div>
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-semibold tracking-tight text-slate-900">
+              Encuentra tu próximo hogar con confianza
+            </h1>
+            <p class="text-slate-700 text-base md:text-lg leading-relaxed">
+              Explora propiedades, descubre los mejores barrios y conecta con agentes de confianza.
+              Agenda visitas cuando te convenga y cierra con seguridad.
+            </p>
+
+            <!-- Search Card -->
+            <div class="rounded-xl border border-slate-200 bg-white/90 shadow-sm p-3 md:p-4 transition-all duration-300 hover:shadow-md hover:-translate-y-0.5">
+              <form class="grid md:grid-cols-12 gap-2 md:gap-3">
+                <div class="md:col-span-5">
+                  <label class="text-xs font-medium text-slate-600">Ubicación</label>
+                  <div class="mt-1.5 relative">
+                    <div class="absolute inset-y-0 left-3 flex items-center pointer-events-none">
+                      <i data-lucide="map-pin" class="h-4 w-4 text-slate-400"></i>
+                    </div>
+                    <input type="text" value="San Carlos de Bariloche" placeholder="Ciudad, barrio o código postal" class="w-full rounded-md border border-slate-300 bg-white pl-10 pr-3 py-2.5 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-300 transition-colors duration-300" />
+                  </div>
+                </div>
+                <div class="md:col-span-3">
+                  <label class="text-xs font-medium text-slate-600">Precio</label>
+                  <div class="mt-1.5 relative">
+                    <select class="w-full appearance-none rounded-md border border-slate-300 bg-white px-3 py-2.5 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-300 transition-colors duration-300">
+                      <option>Cualquiera</option>
+                      <option>US$250k - US$500k</option>
+                      <option>US$500k - US$1M</option>
+                      <option>US$1M - US$2M</option>
+                      <option>US$2M+</option>
+                    </select>
+                    <div class="pointer-events-none absolute inset-y-0 right-2.5 flex items-center">
+                      <i data-lucide="chevron-down" class="h-4 w-4 text-slate-400"></i>
+                    </div>
+                  </div>
+                </div>
+                <div class="md:col-span-3">
+                  <label class="text-xs font-medium text-slate-600">Tipo</label>
+                  <div class="mt-1.5 relative">
+                    <select class="w-full appearance-none rounded-md border border-slate-300 bg-white px-3 py-2.5 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-300 transition-colors duration-300">
+                      <option>Cualquiera</option>
+                      <option>Casa</option>
+                      <option>Departamento</option>
+                      <option>Duplex / Townhouse</option>
+                      <option>Multifamiliar</option>
+                    </select>
+                    <div class="pointer-events-none absolute inset-y-0 right-2.5 flex items-center">
+                      <i data-lucide="chevron-down" class="h-4 w-4 text-slate-400"></i>
+                    </div>
+                  </div>
+                </div>
+                <div class="md:col-span-1 flex">
+                  <button class="inline-flex w-full items-center justify-center gap-2 rounded-md bg-indigo-600 text-white px-4 py-2.5 text-sm font-medium shadow-sm transition-colors duration-300 hover:bg-indigo-500">
+                    <i data-lucide="search" class="h-4 w-4"></i>
+                    Buscar
+                  </button>
+                </div>
+              </form>
+
+              <!-- Quick toggles -->
+              <div class="mt-3 flex flex-wrap items-center gap-2">
+                <span class="text-xs font-medium text-slate-600">Filtros rápidos:</span>
+                <button class="inline-flex items-center gap-1.5 rounded-full border border-slate-300 bg-white px-3 py-1.5 text-xs font-medium text-slate-800 transition-all duration-300 hover:bg-slate-50 hover:border-indigo-300">
+                  <i data-lucide="home" class="h-3.5 w-3.5"></i> Visita abierta
+                </button>
+                <button class="inline-flex items-center gap-1.5 rounded-full border border-slate-300 bg-white px-3 py-1.5 text-xs font-medium text-slate-800 transition-all duration-300 hover:bg-slate-50 hover:border-indigo-300">
+                  <i data-lucide="sparkles" class="h-3.5 w-3.5"></i> Obra nueva
+                </button>
+                <button class="inline-flex items-center gap-1.5 rounded-full border border-slate-300 bg-white px-3 py-1.5 text-xs font-medium text-slate-800 transition-all duration-300 hover:bg-slate-50 hover:border-indigo-300">
+                  <i data-lucide="badge-percent" class="h-3.5 w-3.5"></i> Bajada de precio
+                </button>
+              </div>
+            </div>
+
+            <!-- Trust marks -->
+            <div class="flex items-center gap-6">
+              <div class="flex items-center gap-1.5">
+                <i data-lucide="shield-check" class="h-4 w-4 text-emerald-600"></i>
+                <span class="text-sm font-medium text-slate-700">Publicaciones verificadas</span>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <i data-lucide="calendar" class="h-4 w-4 text-indigo-600"></i>
+                <span class="text-sm font-medium text-slate-700">Visitas en el día</span>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <i data-lucide="lock" class="h-4 w-4 text-sky-600"></i>
+                <span class="text-sm font-medium text-slate-700">Ofertas seguras</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero image collage -->
+          <div class="relative">
+            <div class="grid grid-cols-2 gap-3 md:gap-4">
+              <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?q=80&w=2070&auto=format&fit=crop" class="rounded-xl object-cover h-48 md:h-56 w-full shadow-sm ring-1 ring-slate-200 transition-transform duration-500 hover:scale-[1.02]" alt="Living moderno" />
+              <img src="https://images.unsplash.com/photo-1501183638710-841dd1904471?q=80&w=2070&auto=format&fit=crop" class="rounded-xl object-cover h-48 md:h-56 w-full shadow-sm ring-1 ring-slate-200 transition-transform duration-500 hover:scale-[1.02]" alt="Cocina" />
+              <img src="https://images.unsplash.com/photo-1621619856624-42fd193a0661?w=1080&q=80" class="rounded-xl object-cover h-40 md:h-48 w-full shadow-sm ring-1 ring-slate-200 transition-transform duration-500 hover:scale-[1.02]" alt="Fachada" />
+              <div class="relative rounded-xl h-40 md:h-48 w-full overflow-hidden shadow-sm ring-1 ring-slate-200">
+                <img src="https://images.unsplash.com/photo-1472220625704-91e1462799b2?q=80&w=2070&auto=format&fit=crop" class="h-full w-full object-cover transition-transform duration-500 hover:scale-[1.02]" alt="Dormitorio" />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+                <div class="absolute bottom-2 left-2 inline-flex items-center gap-1.5 rounded-md bg-white/90 px-2 py-1 text-xs font-medium text-slate-800 shadow-sm">
+                  <i data-lucide="camera" class="h-3.5 w-3.5"></i> Lista para visitas
+                </div>
+              </div>
+            </div>
+            <div class="absolute -bottom-4 -left-4 hidden md:flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2.5 shadow-sm">
+              <i data-lucide="users" class="h-4 w-4 text-slate-600"></i>
+              <span class="text-sm font-medium text-slate-700">2.400+ compradores mirando ahora</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="border-t border-slate-200">
+      <div class="max-w-7xl mx-auto px-6 py-10">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+          <div class="rounded-lg border border-slate-200 p-4 bg-white text-center transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md">
+            <div class="text-3xl font-semibold tracking-tight text-slate-900">18k+</div>
+            <div class="text-sm font-medium text-slate-600 mt-1">Publicaciones activas</div>
+          </div>
+          <div class="rounded-lg border border-slate-200 p-4 bg-white text-center transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md">
+            <div class="text-3xl font-semibold tracking-tight text-slate-900">4,9/5</div>
+            <div class="text-sm font-medium text-slate-600 mt-1">Satisfacción de clientes</div>
+          </div>
+          <div class="rounded-lg border border-slate-200 p-4 bg-white text-center transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md">
+            <div class="text-3xl font-semibold tracking-tight text-slate-900">72 h</div>
+            <div class="text-sm font-medium text-slate-600 mt-1">Prom. reserva de visitas</div>
+          </div>
+          <div class="rounded-lg border border-slate-200 p-4 bg-white text-center transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md">
+            <div class="text-3xl font-semibold tracking-tight text-slate-900">US$1.3B</div>
+            <div class="text-sm font-medium text-slate-600 mt-1">Volumen cerrado</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Listings -->
+    <section id="listings" class="border-t border-slate-200">
+      <div class="max-w-7xl mx-auto px-6 py-14">
+        <div class="flex items-end justify-between">
+          <div>
+            <h2 class="text-2xl md:text-3xl font-semibold tracking-tight text-slate-900">Propiedades destacadas</h2>
+            <p class="text-slate-600 mt-1">Las propiedades más buscadas y mejor valoradas.</p>
+          </div>
+          <a href="#" class="inline-flex items-center gap-2 rounded-md border border-slate-300 px-3.5 py-2 text-sm font-medium text-slate-800 shadow-sm transition-all duration-300 hover:bg-slate-50 hover:border-indigo-300 hover:-translate-y-0.5">
+            Ver todas las propiedades <i data-lucide="arrow-right" class="h-4 w-4"></i>
+          </a>
+        </div>
+
+        <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <a href="#" class="rounded-xl border border-slate-200 bg-white p-4 shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md">
+            <div class="relative rounded-lg overflow-hidden aspect-video">
+              <img src="https://images.unsplash.com/photo-1560518883-ff51d8c47960?q=80&w=2070&auto=format&fit=crop" class="w-full h-full object-cover" alt="Casa en el lago" />
+              <div class="absolute top-2 left-2 inline-flex items-center gap-1.5 rounded-md bg-white/90 px-2 py-1 text-xs font-medium text-slate-800 shadow-sm">
+                <i data-lucide="tag" class="h-3.5 w-3.5"></i> En venta
+              </div>
+            </div>
+            <div class="mt-4">
+              <div class="text-lg font-semibold tracking-tight text-slate-900">Casa en el lago con muelle</div>
+              <div class="text-sm text-slate-600 mt-1">Bariloche, Río Negro</div>
+              <div class="mt-3 flex items-center gap-3 text-sm text-slate-700">
+                <div class="inline-flex items-center gap-1.5">
+                  <i data-lucide="bed" class="h-4 w-4"></i> 4
+                </div>
+                <div class="inline-flex items-center gap-1.5">
+                  <i data-lucide="bath" class="h-4 w-4"></i> 3
+                </div>
+                <div class="inline-flex items-center gap-1.5">
+                  <i data-lucide="ruler" class="h-4 w-4"></i> 220 m²
+                </div>
+              </div>
+              <div class="mt-3 text-xl font-semibold tracking-tight text-slate-900">US$ 850.000</div>
+            </div>
+          </a>
+
+          <a href="#" class="rounded-xl border border-slate-200 bg-white p-4 shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md">
+            <div class="relative rounded-lg overflow-hidden aspect-video">
+              <img src="https://images.unsplash.com/photo-1570129477490-b756997b1395?q=80&w=2070&auto=format&fit=crop" class="w-full h-full object-cover" alt="Casa moderna" />
+              <div class="absolute top-2 left-2 inline-flex items-center gap-1.5 rounded-md bg-white/90 px-2 py-1 text-xs font-medium text-slate-800 shadow-sm">
+                <i data-lucide="tag" class="h-3.5 w-3.5"></i> En venta
+              </div>
+            </div>
+            <div class="mt-4">
+              <div class="text-lg font-semibold tracking-tight text-slate-900">Casa moderna con vistas</div>
+              <div class="text-sm text-slate-600 mt-1">Bariloche, Río Negro</div>
+              <div class="mt-3 flex items-center gap-3 text-sm text-slate-700">
+                <div class="inline-flex items-center gap-1.5">
+                  <i data-lucide="bed" class="h-4 w-4"></i> 3
+                </div>
+                <div class="inline-flex items-center gap-1.5">
+                  <i data-lucide="bath" class="h-4 w-4"></i> 2
+                </div>
+                <div class="inline-flex items-center gap-1.5">
+                  <i data-lucide="ruler" class="h-4 w-4"></i> 180 m²
+                </div>
+              </div>
+              <div class="mt-3 text-xl font-semibold tracking-tight text-slate-900">US$ 620.000</div>
+            </div>
+          </a>
+
+          <a href="#" class="rounded-xl border border-slate-200 bg-white p-4 shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md">
+            <div class="relative rounded-lg overflow-hidden aspect-video">
+              <img src="https://images.unsplash.com/photo-1582268404007-a9313271701c?q=80&w=2070&auto=format&fit=crop" class="w-full h-full object-cover" alt="Departamento céntrico" />
+              <div class="absolute top-2 left-2 inline-flex items-center gap-1.5 rounded-md bg-white/90 px-2 py-1 text-xs font-medium text-slate-800 shadow-sm">
+                <i data-lucide="tag" class="h-3.5 w-3.5"></i> En venta
+              </div>
+            </div>
+            <div class="mt-4">
+              <div class="text-lg font-semibold tracking-tight text-slate-900">Departamento céntrico</div>
+              <div class="text-sm text-slate-600 mt-1">Bariloche, Río Negro</div>
+              <div class="mt-3 flex items-center gap-3 text-sm text-slate-700">
+                <div class="inline-flex items-center gap-1.5">
+                  <i data-lucide="bed" class="h-4 w-4"></i> 2
+                </div>
+                <div class="inline-flex items-center gap-1.5">
+                  <i data-lucide="bath" class="h-4 w-4"></i> 1
+                </div>
+                <div class="inline-flex items-center gap-1.5">
+                  <i data-lucide="ruler" class="h-4 w-4"></i> 75 m²
+                </div>
+              </div>
+              <div class="mt-3 text-xl font-semibold tracking-tight text-slate-900">US$ 280.000</div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Neighborhoods -->
+    <section id="neighborhoods" class="border-t border-slate-200">
+      <div class="max-w-7xl mx-auto px-6 py-14">
+        <div class="flex items-end justify-between">
+          <div>
+            <h2 class="text-2xl md:text-3xl font-semibold tracking-tight text-slate-900">Explora barrios</h2>
+            <p class="text-slate-600 mt-1">Descubre el lugar perfecto para tu estilo de vida.</p>
+          </div>
+          <a href="#" class="inline-flex items-center gap-2 rounded-md border border-slate-300 px-3.5 py-2 text-sm font-medium text-slate-800 shadow-sm transition-all duration-300 hover:bg-slate-50 hover:border-indigo-300 hover:-translate-y-0.5">
+            Ver todos los barrios <i data-lucide="arrow-right" class="h-4 w-4"></i>
+          </a>
+        </div>
+
+        <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <a href="#" class="rounded-xl border border-slate-200 bg-white p-4 shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md">
+            <div class="relative rounded-lg overflow-hidden aspect-video">
+              <img src="https://images.unsplash.com/photo-1560518883-ff51d8c47960?q=80&w=2070&auto=format&fit=crop" class="w-full h-full object-cover" alt="Barrio 1" />
+            </div>
+            <div class="mt-4">
+              <div class="text-lg font-semibold tracking-tight text-slate-900">Centro</div>
+              <div class="text-sm text-slate-600 mt-1">120 propiedades</div>
+            </div>
+          </a>
+
+          <a href="#" class="rounded-xl border border-slate-200 bg-white p-4 shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md">
+            <div class="relative rounded-lg overflow-hidden aspect-video">
+              <img src="https://images.unsplash.com/photo-1570129477490-b756997b1395?q=80&w=2070&auto=format&fit=crop" class="w-full h-full object-cover" alt="Barrio 2" />
+            </div>
+            <div class="mt-4">
+              <div class="text-lg font-semibold tracking-tight text-slate-900">Melipal</div>
+              <div class="text-sm text-slate-600 mt-1">85 propiedades</div>
+            </div>
+          </a>
+
+          <a href="#" class="rounded-xl border border-slate-200 bg-white p-4 shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md">
+            <div class="relative rounded-lg overflow-hidden aspect-video">
+              <img src="https://images.unsplash.com/photo-1582268404007-a9313271701c?q=80&w=2070&auto=format&fit=crop" class="w-full h-full object-cover" alt="Barrio 3" />
+            </div>
+            <div class="mt-4">
+              <div class="text-lg font-semibold tracking-tight text-slate-900">Villa Lago Gutiérrez</div>
+              <div class="text-sm text-slate-600 mt-1">60 propiedades</div>
+            </div>
+          </a>
+
+          <a href="#" class="rounded-xl border border-slate-200 bg-white p-4 shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md">
+            <div class="relative rounded-lg overflow-hidden aspect-video">
+              <img src="https://images.unsplash.com/photo-1560518883-ff51d8c47960?q=80&w=2070&auto=format&fit=crop" class="w-full h-full object-cover" alt="Barrio 4" />
+            </div>
+            <div class="mt-4">
+              <div class="text-lg font-semibold tracking-tight text-slate-900">Los Coihues</div>
+              <div class="text-sm font-medium text-slate-600 mt-1">45 propiedades</div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section id="how-it-works" class="border-t border-slate-200">
+      <div class="max-w-7xl mx-auto px-6 py-14">
+        <div class="flex items-end justify-between">
+          <div>
+            <h2 class="text-2xl md:text-3xl font-semibold tracking-tight text-slate-900">Cómo funciona</h2>
+            <p class="text-slate-600 mt-1">Tu camino hacia el hogar perfecto en 3 simples pasos.</p>
+          </div>
+        </div>
+
+        <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md">
+            <div class="inline-flex items-center justify-center h-10 w-10 rounded-md bg-indigo-500 text-white">
+              <i data-lucide="search" class="h-5 w-5"></i>
+            </div>
+            <div class="mt-4 text-lg font-semibold tracking-tight text-slate-900">1. Busca propiedades</div>
+            <p class="mt-1 text-sm text-slate-600">Explora nuestra amplia selección de propiedades verificadas en tu zona.</p>
+          </div>
+
+          <div class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md">
+            <div class="inline-flex items-center justify-center h-10 w-10 rounded-md bg-emerald-500 text-white">
+              <i data-lucide="calendar-check" class="h-5 w-5"></i>
+            </div>
+            <div class="mt-4 text-lg font-semibold tracking-tight text-slate-900">2. Agenda visitas</div>
+            <p class="mt-1 text-sm text-slate-600">Coordina visitas a tu conveniencia con agentes de confianza.</p>
+          </div>
+
+          <div class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md">
+            <div class="inline-flex items-center justify-center h-10 w-10 rounded-md bg-sky-500 text-white">
+              <i data-lucide="lock" class="h-5 w-5"></i>
+            </div>
+            <div class="mt-4 text-lg font-semibold tracking-tight text-slate-900">3. Cierra con seguridad</div>
+            <p class="mt-1 text-sm text-slate-600">Recibe asesoramiento experto y cierra tu operación con total tranquilidad.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Agents -->
+    <section id="agents" class="border-t border-slate-200">
+      <div class="max-w-7xl mx-auto px-6 py-14">
+        <div class="flex items-end justify-between">
+          <div>
+            <h2 class="text-2xl md:text-3xl font-semibold tracking-tight text-slate-900">Nuestros agentes</h2>
+            <p class="text-slate-600 mt-1">Conoce a los expertos que te ayudarán a encontrar tu hogar.</p>
+          </div>
+          <a href="#" class="inline-flex items-center gap-2 rounded-md border border-slate-300 px-3.5 py-2 text-sm font-medium text-slate-800 shadow-sm transition-all duration-300 hover:bg-slate-50 hover:border-indigo-300 hover:-translate-y-0.5">
+            Ver todos los agentes <i data-lucide="arrow-right" class="h-4 w-4"></i>
+          </a>
+        </div>
+
+        <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md">
+            <div class="flex items-center gap-4">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=800&auto=format&fit=crop" alt="Agente" class="h-14 w-14 rounded-full object-cover ring-1 ring-slate-200" />
+              <div>
+                <div class="text-base font-semibold tracking-tight">Juan Pérez</div>
+                <div class="text-sm text-slate-600">Bariloche · 210 ventas</div>
+                <div class="mt-1 flex items-center gap-1 text-amber-600">
+                  <i data-lucide="star" class="h-4 w-4"></i>
+                  <i data-lucide="star" class="h-4 w-4"></i>
+                  <i data-lucide="star" class="h-4 w-4"></i>
+                  <i data-lucide="star" class="h-4 w-4"></i>
+                  <i data-lucide="star-half" class="h-4 w-4"></i>
+                  <span class="ml-1 text-xs font-medium text-slate-700">4,5</span>
+                </div>
+              </div>
+            </div>
+            <div class="mt-4 flex items-center gap-2">
+              <a href="#" class="inline-flex items-center gap-1.5 rounded-md border border-slate-300 bg-white px-3 py-1.5 text-xs font-medium text-slate-800 transition-all duration-300 hover:bg-slate-50 hover:border-indigo-300">
+                <i data-lucide="phone" class="h-3.5 w-3.5"></i> Llamar
+              </a>
+              <a href="#" class="inline-flex items-center gap-1.5 rounded-md bg-indigo-600 text-white px-3 py-1.5 text-xs font-medium transition-colors duration-300 hover:bg-indigo-500">
+                <i data-lucide="mail" class="h-3.5 w-3.5"></i> Mensaje
+              </a>
+            </div>
+          </div>
+
+          <div class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md">
+            <div class="flex items-center gap-4">
+              <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=800&auto=format&fit=crop" alt="Agente" class="h-14 w-14 rounded-full object-cover ring-1 ring-slate-200" />
+              <div>
+                <div class="text-base font-semibold tracking-tight">María García</div>
+                <div class="text-sm text-slate-600">Bariloche · 180 ventas</div>
+                <div class="mt-1 flex items-center gap-1 text-amber-600">
+                  <i data-lucide="star" class="h-4 w-4"></i>
+                  <i data-lucide="star" class="h-4 w-4"></i>
+                  <i data-lucide="star" class="h-4 w-4"></i>
+                  <i data-lucide="star" class="h-4 w-4"></i>
+                  <i data-lucide="star" class="h-4 w-4"></i>
+                  <span class="ml-1 text-xs font-medium text-slate-700">5,0</span>
+                </div>
+              </div>
+            </div>
+            <div class="mt-4 flex items-center gap-2">
+              <a href="#" class="inline-flex items-center gap-1.5 rounded-md border border-slate-300 bg-white px-3 py-1.5 text-xs font-medium text-slate-800 transition-all duration-300 hover:bg-slate-50 hover:border-indigo-300">
+                <i data-lucide="phone" class="h-3.5 w-3.5"></i> Llamar
+              </a>
+              <a href="#" class="inline-flex items-center gap-1.5 rounded-md bg-indigo-600 text-white px-3 py-1.5 text-xs font-medium transition-colors duration-300 hover:bg-indigo-500">
+                <i data-lucide="mail" class="h-3.5 w-3.5"></i> Mensaje
+              </a>
+            </div>
+          </div>
+
+          <div class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md">
+            <div class="flex items-center gap-4">
+              <img src="https://images.unsplash.com/photo-1507003211169-e695c6bdd68d?q=80&w=800&auto=format&fit=crop" alt="Agente" class="h-14 w-14 rounded-full object-cover ring-1 ring-slate-200" />
+              <div>
+                <div class="text-base font-semibold tracking-tight">Carlos Rodríguez</div>
+                <div class="text-sm text-slate-600">Bariloche · 195 ventas</div>
+                <div class="mt-1 flex items-center gap-1 text-amber-600">
+                  <i data-lucide="star" class="h-4 w-4"></i>
+                  <i data-lucide="star" class="h-4 w-4"></i>
+                  <i data-lucide="star" class="h-4 w-4"></i>
+                  <i data-lucide="star" class="h-4 w-4"></i>
+                  <i data-lucide="star-half" class="h-4 w-4"></i>
+                  <span class="ml-1 text-xs font-medium text-slate-700">4,5</span>
+                </div>
+              </div>
+            </div>
+            <div class="mt-4 flex items-center gap-2">
+              <a href="#" class="inline-flex items-center gap-1.5 rounded-md border border-slate-300 bg-white px-3 py-1.5 text-xs font-medium text-slate-800 transition-all duration-300 hover:bg-slate-50 hover:border-indigo-300">
+                <i data-lucide="phone" class="h-3.5 w-3.5"></i> Llamar
+              </a>
+              <a href="#" class="inline-flex items-center gap-1.5 rounded-md bg-indigo-600 text-white px-3 py-1.5 text-xs font-medium transition-colors duration-300 hover:bg-indigo-500">
+                <i data-lucide="mail" class="h-3.5 w-3.5"></i> Mensaje
+              </a>
+            </div>
+          </div>
+
+          <div class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md">
+            <div class="flex items-center gap-4">
+              <img src="https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?q=80&w=800&auto=format&fit=crop" alt="Agente" class="h-14 w-14 rounded-full object-cover ring-1 ring-slate-200" />
+              <div>
+                <div class="text-base font-semibold tracking-tight">Sofía Álvarez</div>
+                <div class="text-sm text-slate-600">Austin · 167 ventas</div>
+                <div class="mt-1 flex items-center gap-1 text-amber-600">
+                  <i data-lucide="star" class="h-4 w-4"></i>
+                  <i data-lucide="star" class="h-4 w-4"></i>
+                  <i data-lucide="star" class="h-4 w-4"></i>
+                  <i data-lucide="star" class="h-4 w-4"></i>
+                  <i data-lucide="star" class="h-4 w-4"></i>
+                  <span class="ml-1 text-xs font-medium text-slate-700">5,0</span>
+                </div>
+              </div>
+            </div>
+            <div class="mt-4 flex items-center gap-2">
+              <a href="#" class="inline-flex items-center gap-1.5 rounded-md border border-slate-300 bg-white px-3 py-1.5 text-xs font-medium text-slate-800 transition-all duration-300 hover:bg-slate-50 hover:border-indigo-300">
+                <i data-lucide="phone" class="h-3.5 w-3.5"></i> Llamar
+              </a>
+              <a href="#" class="inline-flex items-center gap-1.5 rounded-md bg-indigo-600 text-white px-3 py-1.5 text-xs font-medium transition-colors duration-300 hover:bg-indigo-500">
+                <i data-lucide="mail" class="h-3.5 w-3.5"></i> Mensaje
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="border-t border-slate-200">
+      <div class="max-w-7xl mx-auto px-6 py-14">
+        <div class="grid lg:grid-cols-3 gap-6 items-start">
+          <div class="lg:col-span-1">
+            <h2 class="text-2xl md:text-3xl font-semibold tracking-tight text-slate-900">Qué dicen los compradores</h2>
+            <p class="text-slate-600 mt-1">Historias reales de cierres recientes.</p>
+          </div>
+          <div class="lg:col-span-2 grid md:grid-cols-2 gap-6">
+            <div class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md">
+              <div class="flex items-center gap-3">
+                <img src="https://images.unsplash.com/photo-1642615835477-d303d7dc9ee9?w=1080&q=80" class="h-10 w-10 rounded-full object-cover ring-1 ring-slate-200" alt="Cliente" />
+                <div>
+                  <div class="text-sm font-semibold tracking-tight">Priya S.</div>
+                  <div class="text-xs text-slate-600">Cerró en 21 días</div>
+                </div>
+              </div>
+              <p class="mt-3 text-sm text-slate-700">La agenda de visitas fue muy simple y nuestra agente negoció un precio increíble. Súper recomendable.</p>
+              <div class="mt-3 flex items-center gap-1 text-amber-600">
+                <i data-lucide="star" class="h-4 w-4"></i><i data-lucide="star" class="h-4 w-4"></i><i data-lucide="star" class="h-4 w-4"></i><i data-lucide="star" class="h-4 w-4"></i><i data-lucide="star" class="h-4 w-4"></i>
+              </div>
+            </div>
+            <div class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md">
+              <div class="flex items-center gap-3">
+                <img src="https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?q=80&w=800&auto=format&fit=crop" class="h-10 w-10 rounded-full object-cover ring-1 ring-slate-200" alt="Cliente" />
+                <div>
+                  <div class="text-sm font-semibold tracking-tight">Marcus T.</div>
+                  <div class="text-xs text-slate-600">Departamento en NYC</div>
+                </div>
+              </div>
+              <p class="mt-3 text-sm text-slate-700">Nos encantaron las propiedades seleccionadas. Encontramos en una semana y el cierre fue fluido.</p>
+              <div class="mt-3 flex items-center gap-1 text-amber-600">
+                <i data-lucide="star" class="h-4 w-4"></i><i data-lucide="star" class="h-4 w-4"></i><i data-lucide="star" class="h-4 w-4"></i><i data-lucide="star" class="h-4 w-4"></i><i data-lucide="star-half" class="h-4 w-4"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="border-t border-slate-200">
+      <div class="max-w-7xl mx-auto px-6 py-14">
+        <div class="rounded-2xl border border-slate-200 bg-gradient-to-tr from-indigo-50/60 to-white p-6 md:p-10">
+          <div class="grid md:grid-cols-2 gap-8 items-center">
+            <div>
+              <h3 class="text-2xl md:text-3xl font-semibold tracking-tight text-slate-900">Encuentra al agente adecuado</h3>
+              <p class="mt-2 text-slate-600">Cuéntanos tus objetivos y tiempos—te conectamos con un especialista en tu zona.</p>
+              <div class="mt-4 flex flex-wrap gap-3">
+                <div class="inline-flex items-center gap-2 rounded-md border border-slate-300 bg-white px-3 py-1.5 text-xs font-medium text-slate-700">
+                  <i data-lucide="bolt" class="h-3.5 w-3.5"></i> Contacto rápido
+                </div>
+                <div class="inline-flex items-center gap-2 rounded-md border border-slate-300 bg-white px-3 py-1.5 text-xs font-medium text-slate-700">
+                  <i data-lucide="shield-check" class="h-3.5 w-3.5"></i> Profesionales verificados
+                </div>
+                <div class="inline-flex items-center gap-2 rounded-md border border-slate-300 bg-white px-3 py-1.5 text-xs font-medium text-slate-700">
+                  <i data-lucide="smile" class="h-3.5 w-3.5"></i> Sin comisiones
+                </div>
+              </div>
+            </div>
+            <form class="rounded-xl border border-slate-200 bg-white p-4 shadow-sm transition-all duration-300 hover:shadow-md">
+              <div class="grid sm:grid-cols-2 gap-3">
+                <div>
+                  <label class="text-xs font-medium text-slate-600">Nombre</label>
+                  <input type="text" class="mt-1.5 w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-300 transition-colors duration-300" placeholder="Tu nombre" />
+                </div>
+                <div>
+                  <label class="text-xs font-medium text-slate-600">Email</label>
+                  <input type="email" class="mt-1.5 w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-300 transition-colors duration-300" placeholder="tu@email.com" />
+                </div>
+                <div class="sm:col-span-2">
+                  <label class="text-xs font-medium text-slate-600">Ubicación</label>
+                  <input type="text" class="mt-1.5 w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-300 transition-colors duration-300" placeholder="Ciudad o código postal" />
+                </div>
+                <div class="sm:col-span-2">
+                  <label class="text-xs font-medium text-slate-600">¿Qué estás buscando?</label>
+                  <textarea rows="3" class="mt-1.5 w-full rounded-md border border-slate-300 bg-white px-3 py-2.5 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-300 transition-colors duration-300" placeholder="Presupuesto, dormitorios, tiempos..."></textarea>
+                </div>
+              </div>
+              <button class="mt-3 inline-flex w-full items-center justify-center gap-2 rounded-md bg-indigo-600 text-white px-4 py-2.5 text-sm font-medium shadow-sm transition-colors duration-300 hover:bg-indigo-500">
+                <i data-lucide="send" class="h-4 w-4"></i> Conectar con un agente
+              </button>
+              <p class="mt-2 text-[11px] text-slate-500">Al enviar, aceptas ser contactado por un agente. Sin spam.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-200">
+      <div class="max-w-7xl mx-auto px-6 py-10">
+        <div class="grid md:grid-cols-4 gap-8">
+          <div class="md:col-span-2">
+            <a href="#" class="inline-flex items-center gap-2 group" aria-label="Inicio">
+              <span class="relative inline-flex h-8 w-8 items-center justify-center rounded-md bg-slate-900 text-white shadow-sm ring-1 ring-black/5 transition-transform duration-300 group-hover:-translate-y-0.5">
+                <span class="text-[13px] font-semibold tracking-tight">PP</span>
+              </span>
+              <span class="text-lg font-semibold tracking-tight text-slate-900">pozzo propiedades</span>
+            </a>
+            <p class="mt-3 text-sm text-slate-600 max-w-md">Ayudamos a compradores y vendedores a moverse con confianza mediante publicaciones curadas, asesoramiento experto y visitas sin fricción.</p>
+            <div class="mt-4 flex items-center gap-3">
+              <a href="#" class="inline-flex items-center justify-center h-9 w-9 rounded-md border border-slate-300 transition-all duration-300 hover:bg-slate-50 hover:border-indigo-300">
+                <i data-lucide="twitter" class="h-4 w-4 text-slate-700"></i>
+              </a>
+              <a href="#" class="inline-flex items-center justify-center h-9 w-9 rounded-md border border-slate-300 transition-all duration-300 hover:bg-slate-50 hover:border-indigo-300">
+                <i data-lucide="linkedin" class="h-4 w-4 text-slate-700"></i>
+              </a>
+              <a href="#" class="inline-flex items-center justify-center h-9 w-9 rounded-md border border-slate-300 transition-all duration-300 hover:bg-slate-50 hover:border-indigo-300">
+                <i data-lucide="instagram" class="h-4 w-4 text-slate-700"></i>
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <div class="text-sm font-semibold tracking-tight text-slate-900">Compañía</div>
+            <ul class="mt-3 space-y-2 text-sm">
+              <li><a href="#" class="text-slate-600 transition-colors duration-300 hover:text-slate-900">Nosotros</a></li>
+              <li><a href="#" class="text-slate-600 transition-colors duration-300 hover:text-slate-900">Empleos</a></li>
+              <li><a href="#" class="text-slate-600 transition-colors duration-300 hover:text-slate-900">Prensa</a></li>
+              <li><a href="#" class="text-slate-600 transition-colors duration-300 hover:text-slate-900">Contacto</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="text-sm font-semibold tracking-tight text-slate-900">Recursos</div>
+            <ul class="mt-3 space-y-2 text-sm">
+              <li><a href="#" class="text-slate-600 transition-colors duration-300 hover:text-slate-900">Guía para compradores</a></li>
+              <li><a href="#" class="text-slate-600 transition-colors duration-300 hover:text-slate-900">Guía para vendedores</a></li>
+              <li><a href="#" class="text-slate-600 transition-colors duration-300 hover:text-slate-900">Informes de mercado</a></li>
+              <li><a href="#" class="text-slate-600 transition-colors duration-300 hover:text-slate-900">Centro de ayuda</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="mt-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 border-t border-slate-200 pt-4">
+          <p class="text-xs text-slate-500">© <span id="year"></span> pozzo propiedades. Todos los derechos reservados.</p>
+          <div class="flex items-center gap-4 text-xs text-slate-600">
+            <a href="#" class="transition-colors duration-300 hover:text-slate-900">Privacidad</a>
+            <a href="#" class="transition-colors duration-300 hover:text-slate-900">Términos</a>
+            <a href="#" class="transition-colors duration-300 hover:text-slate-900">Cookies</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scripts: Icons, basic interactions -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="js/animations.js"></script>
+    <script>
+      // Render lucide icons
+      lucide.createIcons({ attrs: { stroke: "currentColor", strokeWidth: 1.5 } });
+
+      // Mobile menu toggle
+      const btn = document.getElementById('mobileMenuBtn');
+      const menu = document.getElementById('mobileMenu');
+      btn?.addEventListener('click', () => {
+        menu.classList.toggle('hidden');
+      });
+
+      // Year
+      const y = document.getElementById('year');
+      if (y) y.textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
+
